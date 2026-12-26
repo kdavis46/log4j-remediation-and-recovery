@@ -1,0 +1,4 @@
+Example ID,Fictional service,Owner,Exposure status,Action,Next evidence,Closure
+LAB-01,Customer portal,Web applications,Unknown,Confirm deployed component and version,Dependency inventory,Open
+LAB-02,Reporting service,BI platform,Affected in scenario,Coordinate supported update,Change record and deployment list,Open
+LAB-03,Batch processor,Data operations,Update reported,Verify each instance and business function,Version readback and transaction test,Pending verification
